@@ -1,0 +1,9 @@
+numpy
+scipy
+opencv-python
+PyYAML
+tqdm
+matplotlib
+scikit-image
+numba
+networkx

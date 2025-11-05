@@ -1,0 +1,18 @@
+seed: 2025
+run_name: "demo_default"
+output_dir: "outputs/demo_default"
+
+data:
+  semantic_prob_path: "data/scene01/semantic_prob.png"
+  depth_path: "data/scene01/depth.png"
+  resolution_m: 0.5
+  origin_xy: [0.0, 0.0]
+
+calib:
+  temperature: 0.7
+  dirichlet_alpha: 1.2
+  report_metrics: true
+
+fov:
+  hfov_deg: 60.0
+  vfov_deg: 45.0

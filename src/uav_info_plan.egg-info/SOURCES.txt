@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/uav_info_plan.egg-info/PKG-INFO
+src/uav_info_plan.egg-info/SOURCES.txt
+src/uav_info_plan.egg-info/dependency_links.txt
+src/uav_info_plan.egg-info/top_level.txt
+src/uip/__init__.py
+src/uip/main.py
+src/uip/utils/__init__.py
+src/uip/utils/seed.py
